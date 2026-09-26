@@ -1,0 +1,25 @@
+{
+  "cards": [
+    {"id": "knight-strike", "name": "Strike", "cost": 1, "type": "STRIKE", "aspect": "MIGHT", "damage": 6, "heroClass": "KNIGHT", "rarity": "COMMON", "flavor": "Guild basic training."},
+    {"id": "knight-guard", "name": "Guard", "cost": 1, "type": "GUARD", "aspect": "MIGHT", "block": 5, "heroClass": "KNIGHT", "rarity": "COMMON", "flavor": "Shield up, Captain."},
+    {"id": "knight-heavy", "name": "Heavy Blow", "cost": 2, "type": "STRIKE", "aspect": "MIGHT", "damage": 11, "heroClass": "KNIGHT", "rarity": "COMMON", "flavor": "Put your hips into it."},
+    {"id": "knight-rally", "name": "Rally", "cost": 1, "type": "TRICK", "aspect": "MIGHT", "block": 3, "draw": 1, "heroClass": "KNIGHT", "rarity": "COMMON", "flavor": "To me! To me!"},
+    {"id": "knight-quick", "name": "Quick Cut", "cost": 0, "type": "STRIKE", "aspect": "GUILE", "damage": 3, "heroClass": "KNIGHT", "rarity": "COMMON", "flavor": "Fast is fine."},
+    {"id": "knight-bulwark", "name": "Bulwark", "cost": 2, "type": "GUARD", "aspect": "MIGHT", "block": 11, "heroClass": "KNIGHT", "rarity": "UNCOMMON", "flavor": "A wall with a sword."},
+    {"id": "knight-execute", "name": "Execute", "cost": 3, "type": "STRIKE", "aspect": "MIGHT", "damage": 16, "heroClass": "KNIGHT", "rarity": "RARE", "flavor": "No speeches. Just paperwork."},
+    {"id": "knight-warhorn", "name": "War Horn", "cost": 1, "type": "POWER", "aspect": "MIGHT", "strength": 2, "heroClass": "KNIGHT", "rarity": "UNCOMMON", "flavor": "The isles remember this sound."},
+    {"id": "knight-shieldwall", "name": "Shield Wall", "cost": 3, "type": "GUARD", "aspect": "MIGHT", "block": 20, "heroClass": "KNIGHT", "rarity": "RARE", "flavor": "Nothing passes."},
+    {"id": "neutral-shiv", "name": "Shiv", "cost": 0, "type": "STRIKE", "aspect": "GUILE", "damage": 2, "heroClass": "NEUTRAL", "rarity": "COMMON", "flavor": "Dockside diplomacy."},
+    {"id": "neutral-focus", "name": "Focus", "cost": 0, "type": "TRICK", "aspect": "FOCUS", "draw": 1, "heroClass": "NEUTRAL", "rarity": "COMMON", "flavor": "Breathe. Aim."},
+    {"id": "neutral-second-wind", "name": "Second Wind", "cost": 1, "type": "TRICK", "aspect": "FOCUS", "heal": 4, "heroClass": "NEUTRAL", "rarity": "UNCOMMON", "flavor": "Not done yet."},
+    {"id": "neutral-warcry", "name": "War Cry", "cost": 1, "type": "POWER", "aspect": "MIGHT", "strength": 1, "heroClass": "NEUTRAL", "rarity": "UNCOMMON", "flavor": "LOUDER."},
+    {"id": "neutral-expose", "name": "Expose Weakness", "cost": 1, "type": "TRICK", "aspect": "GUILE", "vulnerable": 2, "heroClass": "NEUTRAL", "rarity": "COMMON", "flavor": "There. Hit there."},
+    {"id": "neutral-cripple", "name": "Cripple", "cost": 1, "type": "TRICK", "aspect": "GUILE", "damage": 3, "weak": 2, "heroClass": "NEUTRAL", "rarity": "COMMON", "flavor": "Kneecaps are load-bearing."},
+    {"id": "curse-doubt", "name": "Doubt", "cost": 0, "type": "CURSE", "aspect": "FOCUS", "unplayable": true, "heroClass": "NEUTRAL", "rarity": "COMMON", "flavor": "Can you really do this?"},
+    {"id": "ranger-aimed", "name": "Aimed Shot", "cost": 1, "type": "STRIKE", "aspect": "GUILE", "damage": 7, "heroClass": "RANGER", "rarity": "COMMON", "flavor": "One arrow. One apology."},
+    {"id": "runemage-spark", "name": "Spark", "cost": 1, "type": "STRIKE", "aspect": "FOCUS", "damage": 7, "heroClass": "RUNEMAGE", "rarity": "COMMON", "flavor": "Every storm starts somewhere."}
+  ],
+  "starterDecks": {
+    "KNIGHT": ["knight-strike", "knight-strike", "knight-strike", "knight-strike", "knight-guard", "knight-guard", "knight-guard", "knight-heavy", "knight-heavy", "knight-rally", "knight-quick", "knight-bulwark"]
+  }
+}
