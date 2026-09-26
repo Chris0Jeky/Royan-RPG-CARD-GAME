@@ -1,0 +1,77 @@
+{
+  "events": [
+    {"id": "cache", "title": "Abandoned Cache", "text": "A cracked skiff-chest, half-buried in cloud-moss.", "choices": [
+      {"id": "take", "text": "Take the gold.", "effects": {"gold": 45}},
+      {"id": "search", "text": "Search the lining.", "effects": {"gold": 25, "draft": true}}]},
+    {"id": "shrine", "title": "Old Shrine", "text": "A weather-worn saint of lost sailors.", "choices": [
+      {"id": "pray", "text": "Pray.", "effects": {"heal": 12}},
+      {"id": "desecrate", "text": "Pry off the gilt.", "effects": {"gold": 30, "damage": 5}}]},
+    {"id": "toll", "title": "Toll Bridge", "text": "A chain bridge. A bored troll. A price list.", "choices": [
+      {"id": "pay", "text": "Pay the toll.", "requires": {"gold": 40}, "effects": {"shards": 1}},
+      {"id": "fight", "text": "Refuse.", "effects": {"damage": 8, "gold": 50}}]},
+    {"id": "smith", "title": "Wandering Smith", "text": "An anvil strapped to a balloon. Somehow.", "choices": [
+      {"id": "buy", "text": "Buy a fine card.", "requires": {"gold": 40}, "effects": {"draft": true}},
+      {"id": "whet", "text": "Hone your edge.", "requires": {"gold": 25}, "effects": {"strength": 1}},
+      {"id": "leave", "text": "Nod and walk on.", "effects": {}}]},
+    {"id": "dust-shrine", "title": "Dust Shrine", "text": "A grinding wheel that hums without hands.", "choices": [
+      {"id": "grind", "text": "Grind spare steel.", "effects": {"dust": 35}},
+      {"id": "meditate", "text": "Meditate to the hum.", "effects": {"heal": 8}}]},
+    {"id": "blood-shrine", "title": "Blood Shrine", "text": "The stone drinks. It is always thirsty.", "choices": [
+      {"id": "bleed", "text": "Offer blood.", "requires": {"hp": 10}, "effects": {"damage": 8, "dust": 40}},
+      {"id": "alms", "text": "Take the alms bowl.", "effects": {"gold": 20}}]},
+    {"id": "guild-desk", "title": "Guild Desk", "text": "Contracts, bounties, and one suspicious parrot.", "choices": [
+      {"id": "hire", "text": "Hire a blade.", "requires": {"gold": 80}, "effects": {"companion": true}},
+      {"id": "bounty", "text": "Take a bounty.", "effects": {"damage": 5, "gold": 60}}]},
+    {"id": "gambler", "title": "Dice Game", "text": "Three sailors, loaded dice, easy money. Allegedly.", "choices": [
+      {"id": "bet", "text": "Bet big.", "requires": {"gold": 30}, "effects": {"gold": 65}},
+      {"id": "sleight", "text": "Palm a few coins.", "effects": {"damage": 4, "gold": 45}}]},
+    {"id": "beggar", "title": "Beggar Captain", "text": "A coat of medals and a cup of nothing.", "choices": [
+      {"id": "give", "text": "Give alms.", "requires": {"gold": 25}, "effects": {"maxHp": 4}},
+      {"id": "refuse", "text": "Walk past.", "effects": {}}]},
+    {"id": "storm", "title": "Sky Squall", "text": "Black clouds ahead, crackling with loose aether.", "choices": [
+      {"id": "ride", "text": "Ride the edge.", "effects": {"damage": 6, "shards": 1}},
+      {"id": "shelter", "text": "Shelter and wait.", "effects": {"heal": 6}}]},
+    {"id": "wreck", "title": "Floating Wreck", "text": "A hulk drifting rudderless between isles.", "choices": [
+      {"id": "salvage", "text": "Strip the rigging.", "effects": {"gold": 30, "dust": 20}},
+      {"id": "hold", "text": "Search the hold.", "effects": {"damage": 7, "draft": true}}]},
+    {"id": "duel", "title": "Challenge Duel", "text": "A masked fencer demands satisfaction. For what is unclear.", "choices": [
+      {"id": "accept", "text": "Accept.", "requires": {"hp": 15}, "effects": {"damage": 10, "strength": 2}},
+      {"id": "decline", "text": "Decline politely.", "effects": {}}]},
+    {"id": "fountain", "title": "Aether Fountain", "text": "Blue light wells up through cracked flagstones.", "choices": [
+      {"id": "drink", "text": "Drink deeply.", "effects": {"heal": 15}},
+      {"id": "bottle", "text": "Bottle some.", "effects": {"gold": 30, "heal": 5}}]},
+    {"id": "archive", "title": "Cloud Archive", "text": "A library chained to a passing cloud.", "choices": [
+      {"id": "study", "text": "Study the manuals.", "effects": {"draft": true}},
+      {"id": "maps", "text": "Copy the charts.", "effects": {"gold": 40}}]},
+    {"id": "forge", "title": "Sky Forge", "text": "Heat shimmer over a floating anvil-isle.", "choices": [
+      {"id": "reforge", "text": "Reforge the deck.", "requires": {"dust": 50}, "effects": {"removeBasic": true}},
+      {"id": "quench", "text": "Quench a blade.", "requires": {"gold": 30}, "effects": {"strength": 1}}]},
+    {"id": "pit", "title": "Fighting Pit", "text": "Sand, sweat, and very short odds.", "choices": [
+      {"id": "fight", "text": "Enter the pit.", "requires": {"hp": 20}, "effects": {"damage": 12, "gold": 80}},
+      {"id": "bet", "text": "Bet on the favorite.", "requires": {"gold": 30}, "effects": {"gold": 55}}]},
+    {"id": "oracle", "title": "Blind Oracle", "text": "She has already seen you arrive. Twice.", "choices": [
+      {"id": "prophecy", "text": "Hear your prophecy.", "requires": {"gold": 20}, "effects": {"maxHp": 3}},
+      {"id": "enemy", "text": "Ask about your foes.", "effects": {"heal": 10}}]},
+    {"id": "stowaway", "title": "Stowaway", "text": "Small hands in the biscuit barrel.", "choices": [
+      {"id": "keep", "text": "Take them on.", "effects": {"companion": true}},
+      {"id": "turnout", "text": "Put them ashore.", "effects": {"gold": 25}}]},
+    {"id": "mine", "title": "Dust Mine", "text": "A hollowed isle glittering with steel-dust.", "choices": [
+      {"id": "work", "text": "Work a shift.", "effects": {"damage": 5, "dust": 50}},
+      {"id": "claim", "text": "Buy a claim.", "requires": {"gold": 60}, "effects": {"dust": 80}}]},
+    {"id": "carnival", "title": "Isle Carnival", "text": "Drums, lanterns, rigged games.", "choices": [
+      {"id": "play", "text": "Play the games.", "requires": {"gold": 25}, "effects": {"draft": true}},
+      {"id": "rest", "text": "Eat and rest.", "effects": {"heal": 10}}]},
+    {"id": "memorial", "title": "Fallen Memorial", "text": "Names of captains, carved small and many.", "choices": [
+      {"id": "honor", "text": "Honor the fallen.", "effects": {"maxHp": 5}},
+      {"id": "loot", "text": "Loot the offerings.", "effects": {"gold": 50, "curse": true}}]},
+    {"id": "smuggler", "title": "Smuggler's Offer", "text": "No questions. No receipts. No refunds.", "choices": [
+      {"id": "relic", "text": "Buy the strange device.", "requires": {"gold": 100}, "effects": {"relic": true}},
+      {"id": "maps", "text": "Buy the charts.", "requires": {"gold": 30}, "effects": {"gold": 45}}]},
+    {"id": "whisper", "title": "Whispering Stone", "text": "It knows your name. It says it wrong on purpose.", "choices": [
+      {"id": "listen", "text": "Listen.", "effects": {"curse": true, "strength": 1}},
+      {"id": "smash", "text": "Smash it.", "effects": {"damage": 6, "dust": 35}}]},
+    {"id": "feast", "title": "Feast Hall", "text": "Long tables, longer toasts.", "choices": [
+      {"id": "feast", "text": "Feast.", "requires": {"gold": 35}, "effects": {"heal": 20}},
+      {"id": "work", "text": "Work the kitchens.", "effects": {"heal": 8, "gold": 15}}]}
+  ]
+}
