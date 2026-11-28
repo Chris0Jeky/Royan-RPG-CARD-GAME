@@ -3,13 +3,13 @@
 ## Test gates (every change)
 
 ```sh
-mvn test          # must be green: 109 tests across 18 suites (W5)
+mvn test          # must be green; use the Maven summary for the current count
 ```
 
 - Engine suites (`combat`, `BattleArts`, `BossPhase`, `EnemyAi`) pin exact numbers —
   multipliers, cover, phases, AI tables. Touching combat math means updating these first.
 - Content suites (`DataLoader`, `LootXp`, `RelicEconomy`, `NarrativeEvent`) pin collection
-  sizes: 90 cards (24/24/24/18), 12 enemies (3 bosses), 20 relics, 28 events, 5 companions,
+  sizes: 90 cards (24/24/24/18), 12 enemies (3 bosses), 20 relics, 32 events, 5 companions,
   3 heroes.
 - Run suites (`RunEngine`, `BattlePlaythrough`, `CampaignPlaythrough`, `InteractiveLoop`,
   `SaveLoad`) pin the loop: drafts, shops, taverns, events, scripted + fuzz campaigns,
@@ -100,6 +100,12 @@ not the script length.
 - [ ] `tools/qa/playtest-bot.py` PASS — full seeded API campaign terminates
       with victory or defeat inside 600 actions (KNIGHT seed 4 reference)
 - [ ] `RELEASE READY` stamp from `release.py` (never tags by itself)
+
+A `RELEASE READY` stamp does not prove the DOM pass ran. Without a supported
+browser, `browser-qa.py` still checks the HTTP/API smoke test and exits zero if
+it passes; `release.py` treats that as a successful gate. Before calling the
+browser gate verified, confirm the output did not report a DOM skip. If it
+did, install a supported browser and rerun the checks.
 
 ## Packaged-artifact checklist (V3 release)
 
