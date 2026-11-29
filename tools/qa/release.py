@@ -17,6 +17,7 @@ Stdlib only.
 
 import glob
 import os
+import shutil
 import subprocess
 import sys
 
@@ -37,6 +38,12 @@ def run(name, cmd):
 
 
 def main():
+    if shutil.which("mvn") is None:
+        print("mvn not found on PATH. Install Maven 3.9 and JDK 17, or configure "
+              "the portable toolchain described in ORCHESTRATION.md.", file=sys.stderr, flush=True)
+        print("RELEASE NOT READY", flush=True)
+        return 1
+
     python = sys.executable
     results = []
 
