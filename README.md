@@ -34,7 +34,7 @@ Requires JDK 17 + Maven 3.9 once (portable install:
 This is THE way to run from source. Other modes:
 
 ```sh
-mvn test                                   # full gate: 137 tests, must be green
+mvn test                                   # full unit/integration suite
 ./play.sh                                  # ...then in the browser: campaign, skirmish, daily
 ```
 
@@ -42,9 +42,12 @@ Terminal instead of browser (from `mvn -q compile`, run `java -cp`
 per [AGENTS.md](AGENTS.md)): `play [CLASS] [seed]`, `continue`, `auto [seed]
 [CLASS]`, `serve [port]` (port `0` = free port, browser auto-opens).
 
-Release engineering: `python tools/qa/release.py` runs every gate (suite,
-artifact smoke, browser QA, full-campaign playtest bot) and stamps readiness.
-CI runs the suite + artifact smoke on every push.
+Release engineering: see [QA and release checks](docs/QA.md). Run
+`python tools/qa/release.py` for the suite, artifact smoke, browser QA and
+full-campaign playtest bot. Check the browser output for a skipped DOM pass
+before using the readiness stamp as release evidence. CI runs the suite and
+artifact smoke on pushes and pull requests; it does not run the browser or
+full-campaign playtest gates.
 
 ## Docs
 
